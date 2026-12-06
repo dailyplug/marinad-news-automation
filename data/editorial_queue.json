@@ -36695,6 +36695,57 @@
       ],
       "virality_score": 18,
       "category": "политика"
+    },
+    "7ead4b69ac88d119": {
+      "id": "Пятый канал:https://www.5-tv.ru/news/5098222/led-nevyderzal-muzcina-pogib-pytaas-spasti-sobaku-vrostovskoj-oblasti-aii/",
+      "source": "Пятый канал",
+      "title": "Лед не выдержал: мужчина погиб, пытаясь спасти собаку в Ростовской области",
+      "link": "https://www.5-tv.ru/news/5098222/led-nevyderzal-muzcina-pogib-pytaas-spasti-sobaku-vrostovskoj-oblasti-aii/",
+      "description": "Сейчас на месте происшествия работают сотрудники экстренных служб.",
+      "published": "2026-12-05T13:11:00+00:00",
+      "score": 63,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 24 часов"
+      ],
+      "virality_score": 54,
+      "category": "происшествия"
+    },
+    "50fb2a5de95c9fcc": {
+      "id": "ТАСС:https://tass.ru/obschestvo/28388285",
+      "source": "ТАСС",
+      "title": "Актер Андрей Губин погиб в зоне СВО",
+      "link": "https://tass.ru/obschestvo/28388285",
+      "description": "Похороны прошли 3 декабря на Северском кладбище",
+      "published": "2026-12-05T21:27:50+00:00",
+      "score": 65,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "35f8530b4117d99b": {
+      "id": "Пятый канал:https://www.5-tv.ru/news/5098207/opasnoe-uvlecenie-vvoroneze-fotograf-vladimir-malder-pogib-podo-ldom/",
+      "source": "Пятый канал",
+      "title": "Опасное увлечение: в Воронеже фотограф Владимир Малдер погиб подо льдом",
+      "link": "https://www.5-tv.ru/news/5098207/opasnoe-uvlecenie-vvoroneze-fotograf-vladimir-malder-pogib-podo-ldom/",
+      "description": "Два года назад мужчина уже проваливался в ледяную воду. Тогда его спас друг.",
+      "published": "2026-12-05T09:34:00+00:00",
+      "score": 63,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 24 часов"
+      ],
+      "virality_score": 47,
+      "category": "происшествия"
     }
   },
   "update_offset": 0,
