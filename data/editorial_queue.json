@@ -37930,6 +37930,93 @@
       ],
       "virality_score": 18,
       "category": "политика"
+    },
+    "7310f891b38f69ba": {
+      "id": "ТАСС:https://tass.ru/proisshestviya/28412309",
+      "source": "ТАСС",
+      "title": "В Тольятти в ДТП погибли три человека",
+      "link": "https://tass.ru/proisshestviya/28412309",
+      "description": "Среди них подросток",
+      "published": "2026-12-13T05:39:01+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погибли",
+        "важная тема: погибли",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "27e59fb051ea52c6": {
+      "id": "Российская газета:3510850",
+      "source": "Российская газета",
+      "title": "В Тольятти легковушка влетела в столб, погибли три человека",
+      "link": "https://rg.ru/2026/12/13/reg-pfo/v-toliatti-legkovushka-vletela-v-stolb-pogibli-tri-cheloveka.html",
+      "description": "В Тольятти Самарской области водитель не справился с управлением и врезался в световую опору, в результате ДТП погибли три человека. Об этом сообщило ГУ МВД России по региону.",
+      "published": "2026-12-13T05:13:03+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погибли",
+        "важная тема: погибли",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "7267830d6885ed85": {
+      "id": "Meduza:https://meduza.io/news/2026/12/12/v-serbii-ob-yavlen-trehdnevnyy-traur-v-rezultate-vzryvov-na-zavode-pod-belgradom-pogibli-15-chelovek",
+      "source": "Meduza",
+      "title": "В Сербии объявлен трехдневный траур. В результате взрывов на заводе под Белградом погибли 11 человек",
+      "link": "https://meduza.io/news/2026/12/12/v-serbii-ob-yavlen-trehdnevnyy-traur-v-rezultate-vzryvov-na-zavode-pod-belgradom-pogibli-15-chelovek",
+      "description": "Правительство Сербии объявило трехдневный национальный траур по погибшим в результате взрывов на оборонном заводе в Бариче.",
+      "published": "2026-12-12T16:43:25+00:00",
+      "score": 64,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погибли",
+        "важная тема: погибли",
+        "тематическое упоминание в описании",
+        "свежесть: до 24 часов"
+      ],
+      "virality_score": 46,
+      "category": "происшествия"
+    },
+    "c2d62a24339cc0c4": {
+      "id": "Москва 24:975208",
+      "source": "Москва 24",
+      "title": "RMF24: Польша затормозила переговоры о вступлении Украины в Евросоюз",
+      "link": "https://www.m24.ru/news/13122026/975208",
+      "description": "Варшава потребовала от Брюсселя дополнительных гарантий для польских фермеров перед интеграцией Украины",
+      "published": "2026-12-13T01:25:00+00:00",
+      "score": 40,
+      "score_reasons": [
+        "категория: международные события",
+        "сигнал в заголовке: евросоюз, переговоры",
+        "дополнительная тема: переговоры",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 18,
+      "category": "международные события"
+    },
+    "c9dcbdaecd363f2f": {
+      "id": "Meduza:https://meduza.io/news/2026/12/12/premier-ministr-belgii-ushel-v-otstavku-pravitelstvo-strany-uzhe-neskolko-mesyatsev-ne-mozhet-prinyat-byudzhet",
+      "source": "Meduza",
+      "title": "Премьер-министр Бельгии ушел в отставку. Правительство страны уже несколько месяцев не может принять бюджет",
+      "link": "https://meduza.io/news/2026/12/12/premier-ministr-belgii-ushel-v-otstavku-pravitelstvo-strany-uzhe-neskolko-mesyatsev-ne-mozhet-prinyat-byudzhet",
+      "description": "Премьер-министр Бельгии Барт де Вевер подал в отставку после провала переговоров по бюджету на 2027 год, пишет Reuters.",
+      "published": "2026-12-12T15:57:25+00:00",
+      "score": 38,
+      "score_reasons": [
+        "категория: политика",
+        "сигнал в заголовке: правительство, министр",
+        "сигнал в описании: министр",
+        "дополнительная тема: правительство",
+        "свежесть: до 24 часов"
+      ],
+      "virality_score": 23,
+      "category": "политика"
     }
   },
   "update_offset": 0,
