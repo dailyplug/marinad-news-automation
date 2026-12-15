@@ -38210,6 +38210,129 @@
       ],
       "virality_score": 18,
       "category": "политика"
+    },
+    "edbb4802672daee5": {
+      "id": "Meduza:https://meduza.io/news/2026/12/15/v-sverdlovskoy-oblasti-proizoshel-vzryv-gaza-v-pyatietazhnom-dome-zdanie-chastichno-razrusheno-odin-chelovek-pogib",
+      "source": "Meduza",
+      "title": "В Свердловской области произошел взрыв газа в пятиэтажном доме. Здание частично разрушено. Один человек погиб",
+      "link": "https://meduza.io/news/2026/12/15/v-sverdlovskoy-oblasti-proizoshel-vzryv-gaza-v-pyatietazhnom-dome-zdanie-chastichno-razrusheno-odin-chelovek-pogib",
+      "description": "Один человек погиб и двое пострадали в результате взрыва газа в пятиэтажном жилом доме в городе Верхняя Салда в Свердловской области, сообщает МЧС России.",
+      "published": "2026-12-15T09:24:55+00:00",
+      "score": 79,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "сигнал в заголовке: взрыв",
+        "сигнал в описании: пострадали",
+        "важная тема: погиб",
+        "дополнительная тема: взрыв",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "70a6650dca176af4": {
+      "id": "Meduza:https://meduza.io/news/2026/12/15/klienty-t-banka-pozhalovalis-na-massovyy-sboy",
+      "source": "Meduza",
+      "title": "Клиенты «Т-Банка» пожаловались на массовый сбой",
+      "link": "https://meduza.io/news/2026/12/15/klienty-t-banka-pozhalovalis-na-massovyy-sboy",
+      "description": "Пользователи сообщили о сбое в работе сервисов российского «Т-Банка». Downdetector получил за час 2,7 тысячи жалоб. Чаще всего у клиентов банка не открывалось мобильное приложение, также они сообщали о безуспешных попытках открыть сайт банка.",
+      "published": "2026-12-15T08:17:15+00:00",
+      "score": 65,
+      "score_reasons": [
+        "категория: технологии",
+        "сильный сигнал: массовый сбой",
+        "важная тема: массовый сбой",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 18,
+      "category": "технологии"
+    },
+    "ee06b91fd025ba69": {
+      "id": "ТАСС:https://tass.ru/proisshestviya/28418963",
+      "source": "ТАСС",
+      "title": "Dawn: в Пакистане при взрыве у полицейского участка погибли два человека",
+      "link": "https://tass.ru/proisshestviya/28418963",
+      "description": "Еще восемь пострадали, уточнила газета",
+      "published": "2026-12-15T11:16:55+00:00",
+      "score": 71,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погибли",
+        "сигнал в описании: пострадали",
+        "важная тема: погибли",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "63f96c5c3a0f614b": {
+      "id": "ТАСС:https://tass.ru/armiya-i-opk/28418807",
+      "source": "ТАСС",
+      "title": "Погиб командир отряда спецназа \"Ахмат\" с позывным Апти Охотник",
+      "link": "https://tass.ru/armiya-i-opk/28418807",
+      "description": "Он находился в зоне специальной военной операции с первых дней ее проведения",
+      "published": "2026-12-15T10:51:32+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "c9eba075e6ce703e": {
+      "id": "Лента.ру:https://lenta.ru/news/2026/12/15/sbornaya-rossii-sygraet-pervyy-match-v-2027-godu-s-omanom/",
+      "source": "Лента.ру",
+      "title": "Сборная России сыграет первый матч в 2027 году с Оманом",
+      "link": "https://lenta.ru/news/2026/12/15/sbornaya-rossii-sygraet-pervyy-match-v-2027-godu-s-omanom/",
+      "description": "",
+      "published": "2026-12-15T11:01:35+00:00",
+      "score": 39,
+      "score_reasons": [
+        "категория: спорт",
+        "сигнал в заголовке: сборная россии",
+        "дополнительная тема: сборная россии",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 22,
+      "category": "спорт"
+    },
+    "e7bed6adfc12a885": {
+      "id": "Meduza:https://meduza.io/news/2026/12/14/gosduma-otlozhila-zakonoproekt-o-nakazanii-dlya-teh-kto-snimaet-udary-bpla-putin-sovetoval-vesti-s-takimi-lyudmi-raz-yasnitelnuyu-rabotu",
+      "source": "Meduza",
+      "title": "Госдума отложила законопроект о наказании для тех, кто снимает удары БПЛА. Путин советовал вести с такими людьми «разъяснительную работу»",
+      "link": "https://meduza.io/news/2026/12/14/gosduma-otlozhila-zakonoproekt-o-nakazanii-dlya-teh-kto-snimaet-udary-bpla-putin-sovetoval-vesti-s-takimi-lyudmi-raz-yasnitelnuyu-rabotu",
+      "description": "Совет Госдумы отложил рассмотрение законопроекта, который предусматривает до пяти лет лишения свободы за распространение информации о последствиях украинских ударов. Об этом сообщили источники РБК и «Интерфакса».",
+      "published": "2026-12-14T19:24:24+00:00",
+      "score": 40,
+      "score_reasons": [
+        "категория: политика",
+        "сигнал в заголовке: госдума, законопроект",
+        "дополнительная тема: госдума, законопроект",
+        "свежесть: до 24 часов"
+      ],
+      "virality_score": 18,
+      "category": "политика"
+    },
+    "20f738d2dc338172": {
+      "id": "BBC News Русская служба:https://www.bbc.com/russian/articles/cq0k60vg0l74o#0",
+      "source": "BBC News Русская служба",
+      "title": "Птицы вместо окон и мостов. Европейский центробанк показал дизайн новых евро",
+      "link": "https://www.bbc.com/russian/articles/cq0k60vg0l74o?at_medium=RSS&at_campaign=rss",
+      "description": "Европейский центральный банк (ЕЦБ) обнародовал дизайн новых банкнот евро — с момента введения общеевропейской валюты в наличное обращение в 2002 году их облик столь существенно изменится впервые.",
+      "published": "2026-12-15T10:39:03+00:00",
+      "score": 39,
+      "score_reasons": [
+        "категория: экономика",
+        "сигнал в заголовке: центробанк",
+        "дополнительная тема: центробанк",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 18,
+      "category": "экономика"
     }
   },
   "update_offset": 0,
