@@ -41294,6 +41294,74 @@
       ],
       "virality_score": 18,
       "category": "экономика"
+    },
+    "31565a86376228e4": {
+      "id": "Пятый канал:https://www.5-tv.ru/news/5101227/osuzdennye-zaterakt-vkrokuse-obzaluut-poziznennye-sroki-povideosvazi/",
+      "source": "Пятый канал",
+      "title": "Осужденные за теракт в «Крокусе» обжалуют пожизненные сроки по видеосвязи",
+      "link": "https://www.5-tv.ru/news/5101227/osuzdennye-zaterakt-vkrokuse-obzaluut-poziznennye-sroki-povideosvazi/",
+      "description": "Заседание по жалобам на вынесенный им приговор пройдет во Власихе в закрытом режиме.",
+      "published": "2026-12-24T22:35:00+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: теракт",
+        "важная тема: теракт",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 52,
+      "category": "происшествия"
+    },
+    "8832c33e1d8efc89": {
+      "id": "РИА Новости:https://ria.ru/20261224/posolstvo-2141136053.html",
+      "source": "РИА Новости",
+      "title": "Посольство России в Пакистане осудило теракт во время похорон",
+      "link": "https://ria.ru/20261224/posolstvo-2141136053.html",
+      "description": "",
+      "published": "2026-12-24T19:08:41+00:00",
+      "score": 65,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: теракт",
+        "важная тема: теракт",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "c010e4234dd30e5b": {
+      "id": "Meduza:https://meduza.io/news/2026/12/24/v-rostovskoy-oblasti-odin-chelovek-pogib-v-rezultate-ataki-ukrainy-pered-prekrascheniem-ognya",
+      "source": "Meduza",
+      "title": "В Ростовской области один человек погиб в результате атаки Украины перед прекращением огня",
+      "link": "https://meduza.io/news/2026/12/24/v-rostovskoy-oblasti-odin-chelovek-pogib-v-rezultate-ataki-ukrainy-pered-prekrascheniem-ognya",
+      "description": "В результате вечерней атаки Украины на Ростовскую область один человек погиб, еще шесть получили ранения, сообщил губернатор Юрий Слюсарь.",
+      "published": "2026-12-24T05:37:21+00:00",
+      "score": 63,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 24 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "04d233b601fff18d": {
+      "id": "Российская газета:3519500",
+      "source": "Российская газета",
+      "title": "Конгрессвумен Луна объяснила, почему Трамп доверил переговоры по Украине Кушнеру",
+      "link": "https://rg.ru/2026/12/25/kongressvumen-luna-obiasnila-pochemu-tramp-doveril-peregovory-po-ukraine-kushneru.html",
+      "description": "Спецпредставитель и зять президента США Джаред Кушнер - самый близкий конфидент Дональда Трампа. Именно поэтому американский лидер поручил ему выступать от имени Вашингтона на переговорах по Украине, заявила РИА Новости член палаты представителей конгресса США Анна Паулина Луна.",
+      "published": "2026-12-24T22:42:08+00:00",
+      "score": 39,
+      "score_reasons": [
+        "категория: политика",
+        "сигнал в заголовке: переговоры",
+        "дополнительная тема: переговоры",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 18,
+      "category": "политика"
     }
   },
   "update_offset": 0,
