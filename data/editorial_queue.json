@@ -41919,6 +41919,74 @@
       ],
       "virality_score": 46,
       "category": "происшествия"
+    },
+    "03d6e31179af5fc3": {
+      "id": "ТАСС:https://tass.ru/proisshestviya/28456695",
+      "source": "ТАСС",
+      "title": "На Ставрополье подросток на мотоцикле врезался в опору ЛЭП и погиб",
+      "link": "https://tass.ru/proisshestviya/28456695",
+      "description": "Проводится проверка, сообщили в прокуратуре региона",
+      "published": "2026-12-26T21:41:56+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "fffa30cc6b647d71": {
+      "id": "ТАСС:https://tass.ru/mezhdunarodnaya-panorama/28456549",
+      "source": "ТАСС",
+      "title": "WAFA: в Газе погибли не менее 10 палестинцев за сутки",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28456549",
+      "description": "Один из них умер после удара беспилотника по центру города, другой погиб от огнестрельных ранений, пишет агентство",
+      "published": "2026-12-26T18:57:23+00:00",
+      "score": 65,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погибли",
+        "важная тема: погибли",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 46,
+      "category": "происшествия"
+    },
+    "31176acdc73c041b": {
+      "id": "Лента.ру:https://lenta.ru/news/2026/12/26/neskolko-chelovek-pogibli-pri-raketnoy-atake-na-stolitsu-saudovskoy-aravii/",
+      "source": "Лента.ру",
+      "title": "Несколько человек погибли при ракетной атаке на столицу Саудовской Аравии",
+      "link": "https://lenta.ru/news/2026/12/26/neskolko-chelovek-pogibli-pri-raketnoy-atake-na-stolitsu-saudovskoy-aravii/",
+      "description": "",
+      "published": "2026-12-26T18:53:01+00:00",
+      "score": 65,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погибли",
+        "важная тема: погибли",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "4ab1fe0f9153b5da": {
+      "id": "Российская газета:3520368",
+      "source": "Российская газета",
+      "title": "Стубб объяснил, почему Европа должна вести прямые переговоры с Путиным",
+      "link": "https://rg.ru/2026/12/27/stubb-obiasnil-pochemu-evropa-dolzhna-vesti-priamye-peregovory-s-putinym.html",
+      "description": "Достичь мира на Украине без прямых переговоров Европы с Владимиром Путиным невозможно. Об этом заявил президент Финляндии Александр Стубб.",
+      "published": "2026-12-26T23:21:04+00:00",
+      "score": 39,
+      "score_reasons": [
+        "категория: политика",
+        "сигнал в заголовке: переговоры",
+        "дополнительная тема: переговоры",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 18,
+      "category": "политика"
     }
   },
   "update_offset": 0,
