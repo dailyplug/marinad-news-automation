@@ -42195,6 +42195,107 @@
       ],
       "virality_score": 22,
       "category": "политика"
+    },
+    "db70dad3281fed7c": {
+      "id": "Российская газета:3520706",
+      "source": "Российская газета",
+      "title": "Pattaya News: В Таиланде управлявший мотоциклом россиянин погиб в ДТП с собакой",
+      "link": "https://rg.ru/2026/12/28/pattaya-news-v-tailande-turist-iz-rossii-pogib-v-dtp-posle-stolknoveniia-s-psom.html",
+      "description": "В Таиланде в ДТП погиб россиянин, сбив выбежавшую на дорогу собаку. Об этом сообщает портал Pattaya News .",
+      "published": "2026-12-27T22:21:06+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "e146997f50afcd3e": {
+      "id": "РИА Новости:https://ria.ru/20261228/dtp-2141729432.html",
+      "source": "РИА Новости",
+      "title": "СМИ: россиянин погиб в ДТП с мотоциклом в Паттайе, сбив собаку",
+      "link": "https://ria.ru/20261228/dtp-2141729432.html",
+      "description": "",
+      "published": "2026-12-27T21:57:47+00:00",
+      "score": 67,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "23720bcc35246ba6": {
+      "id": "ТАСС:https://tass.ru/mezhdunarodnaya-panorama/28458051",
+      "source": "ТАСС",
+      "title": "Reuters: глава Банка Израиля подал в отставку",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28458051",
+      "description": "Амир Ярон намерен уйти с должности в марте 2027 года",
+      "published": "2026-12-27T20:20:45+00:00",
+      "score": 51,
+      "score_reasons": [
+        "категория: политика",
+        "сильный сигнал: подал в отставку",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 18,
+      "category": "политика"
+    },
+    "8382232e7c105162": {
+      "id": "Лента.ру:https://lenta.ru/news/2026/12/27/rossiyanin-pogib-posle-stolknoveniya-s-sobakoy/",
+      "source": "Лента.ру",
+      "title": "Россиянин погиб после столкновения с собакой",
+      "link": "https://lenta.ru/news/2026/12/27/rossiyanin-pogib-posle-stolknoveniya-s-sobakoy/",
+      "description": "",
+      "published": "2026-12-27T20:44:13+00:00",
+      "score": 65,
+      "score_reasons": [
+        "категория: происшествия",
+        "сильный сигнал: погиб",
+        "важная тема: погиб",
+        "свежесть: до 6 часов"
+      ],
+      "virality_score": 42,
+      "category": "происшествия"
+    },
+    "b53a85fa22368707": {
+      "id": "Лента.ру:https://lenta.ru/news/2026/12/27/vens-i-bessent-popytalis-vstupit-v-pryamye-peregovory-s-iranom/",
+      "source": "Лента.ру",
+      "title": "Вэнс и Бессент попытались вступить в прямые переговоры с Ираном",
+      "link": "https://lenta.ru/news/2026/12/27/vens-i-bessent-popytalis-vstupit-v-pryamye-peregovory-s-iranom/",
+      "description": "",
+      "published": "2026-12-27T22:59:00+00:00",
+      "score": 39,
+      "score_reasons": [
+        "категория: политика",
+        "сигнал в заголовке: переговоры",
+        "дополнительная тема: переговоры",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 18,
+      "category": "политика"
+    },
+    "a19b2f6b09fbbcea": {
+      "id": "РИА Новости:https://ria.ru/20261228/peregovory-2141731213.html",
+      "source": "РИА Новости",
+      "title": "Трамп заявил, что США ведут непрямые переговоры с Ираном",
+      "link": "https://ria.ru/20261228/peregovory-2141731213.html",
+      "description": "",
+      "published": "2026-12-27T22:51:28+00:00",
+      "score": 39,
+      "score_reasons": [
+        "категория: политика",
+        "сигнал в заголовке: переговоры",
+        "дополнительная тема: переговоры",
+        "свежесть: до 2 часов"
+      ],
+      "virality_score": 18,
+      "category": "политика"
     }
   },
   "update_offset": 0,
